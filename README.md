@@ -107,26 +107,6 @@ Expected signs:
 - `enabled-extensions` contains `kimpanel@kde.org`.
 - The Fcitx5 Wayland Diagnose popup no longer appears after login.
 
-## GitHub Notes
-
-To publish this folder to GitHub from a fresh Ubuntu system, install `git` and optionally GitHub CLI:
-
-```bash
-sudo apt update
-sudo apt install git gh
-gh auth login
-```
-
-Then create and push a repo:
-
-```bash
-cd ~/fcitx5-gnome-wayland-fix
-git init
-git add README.md fix-fcitx5-gnome-wayland.sh
-git commit -m "Document Fcitx5 GNOME Wayland fix"
-gh repo create fcitx5-gnome-wayland-fix --public --source=. --remote=origin --push
-```
-
 ## References
 
 - Fcitx5 Wayland GNOME guide: https://fcitx-im.org/wiki/Using_Fcitx_5_on_Wayland#GNOME
